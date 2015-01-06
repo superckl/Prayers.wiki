@@ -6,21 +6,20 @@
 - Holy water bucket and bottle
 - Protect from magic, melee, and ranged icons (16x16?)
 - Background for overhead prayers
-- Basic altar model
+- altar model
 - Potion booster prayer icon
 - Four levels of melee strength boosting prayers
 - Four levels of projectile strength boosting prayers
 - Protect items prayer
 - Banner
-- Prayer boost, restore, and instant restore potions (level I and II)
+- Prayer boost, restore, raise, and instant restore potions (level I and II)
 
 ### Planned Features
 
-- Altar boosting blocks (increase altar power if placed near)
+- Dynamic altars that change based on what they're made of.
 - A way to brew the new potions. Adding them to vanilla stand isn't feasible.
 - More prayers
 - Unlockable prayers
-- Tier 2 altar
 
 ### Ideas and Theory
 
@@ -30,5 +29,11 @@
 
 ## Discussion Outlines
 
-### Basic Altar Recipe
-> For the basic altar's recipe, it should be fairly expensive. The possibility of adding blocks such as blessed obsidian and jeweled quartz was discussed. These blocks would be used in the the recipe, function as "altar boosters", and might be used in future multi-block structures. They will also hopefully be aesthetically pleasing so they can be used as decoration. 
+### Altars
+> Altars will be multi-block structures. We have not decided on their general shape or size. An activation ritual will be required.
+
+### Potions
+> There are four types of potions. They will be brewed by required a base potion from vanilla brewing and then some additional steps at an altar.
+
+### Prayer Points
+> A player's max prayer points is increased by consuming a potion that can be brewed or found in dungeons.
