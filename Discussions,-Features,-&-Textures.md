@@ -4,7 +4,7 @@
 - Bone items
 - Holy water fluid
 - Holy water bucket and bottle
-- Protext from magic, melee, and ranged icons (16x16?)
+- Protect from magic, melee, and ranged icons (16x16?)
 - Background for overhead prayers
 - Basic altar model
 - Potion booster prayer icon
@@ -26,4 +26,4 @@
 
 - Mobs that use prayers
 - Curses/alternate prayer books
-- New dimesnions (Olympia-esque?)
+- New dimensions (Olympia-esque?)
