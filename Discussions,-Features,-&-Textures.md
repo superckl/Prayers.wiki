@@ -33,7 +33,7 @@
 > Altars will be multi-block structures. We have not decided on their general shape or size. An activation ritual will be required.
 
 ### Potions
-> There are four types of potions. They will be brewed by required a base potion from vanilla brewing and then some additional steps at an altar.
+> There are four types of potions. They will be brewed by requiring a base potion from vanilla brewing and then some additional steps at an altar.
 
 ### Prayer Points
 > A player's max prayer points is increased by consuming a potion that can be brewed or found in dungeons.
