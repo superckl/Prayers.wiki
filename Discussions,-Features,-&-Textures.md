@@ -27,3 +27,8 @@
 - Mobs that use prayers
 - Curses/alternate prayer books
 - New dimensions (Olympia-esque?)
+
+## Discussion Outlines
+
+### Basic Altar Recipe
+> For the basic altar's recipe, it should be fairly expensive. The possibility of adding blocks such as blessed obsidian and jeweled quartz was discussed. These blocks would be used in the the recipe, function as "altar boosters", and might be used in future multi-block structures. They will also hopefully be aesthetically pleasing so they can be used as decoration. 
