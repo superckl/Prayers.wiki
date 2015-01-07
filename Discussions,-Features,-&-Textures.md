@@ -2,6 +2,7 @@
 
 - General Prayer icon
 - Bone items
+- Prayer tome item
 - Holy water fluid
 - Holy water bucket and bottle
 - Protect from magic, melee, and ranged icons (16x16?)
