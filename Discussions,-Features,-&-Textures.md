@@ -37,6 +37,7 @@
 - Player prayer points system is implemented.
 - Lots of prayers. Many are inspired by Runescape.
 - Altars can be used to recharge points. Activation ritual is complete and working, but not for the multiblock.
+- The system for crafting at offering tables is implemented. Holy water is currently using it.
 - Offering tables can hold items
 - Bone drops
 - Holy water fluid and bottles
