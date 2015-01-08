@@ -1,5 +1,6 @@
 ### Needed Textures
 
+- Offering table model
 - General Prayer icon
 - Bone items
 - Prayer tome item
