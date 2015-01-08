@@ -18,15 +18,31 @@
 ### Planned Features
 
 - Dynamic altars that change based on what they're made of.
-- A way to brew the new potions. Adding them to vanilla stand isn't feasible.
+- Altar generation in villages.
+- Potion brewing at altars.
+- A more aesthetically pleasing display for prayer points.
 - More prayers
-- Unlockable prayers
 
 ### Ideas and Theory
 
 - Mobs that use prayers
 - Curses/alternate prayer books
 - New dimensions (Olympia-esque?)
+
+### Current Features
+
+- Unlockable prayers through prayer tomes found in loot chests.
+- Various Prayer potions, namely one that increases your max points found in loot chests. Will also be able to be brewed at altars.
+- Player prayer points system is implemented.
+- Lots of prayers. Many are inspired by Runescape.
+- Altars can be used to recharge points. Activation ritual is complete and working, but not for the multiblock.
+- Offering tables can hold items
+- Bone drops
+- Holy water fluid and bottles
+- Overhead prayers correctly render above a player's head.
+- Players can activate their prayers through a GUI. It can be opened by pressing "P".
+- Several commands to make points and altar management easier for server admins.
+- Waila integration
 
 ## Discussion Outlines
 
