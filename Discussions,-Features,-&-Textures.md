@@ -7,8 +7,8 @@
 - Holy water fluid
 - Holy water bucket and bottle
 - Protect from magic, melee, and ranged icons (16x16?)
+- Undead Wizard Priest model (Four different textures for increasing levels)
 - Background for overhead prayers
-- altar model
 - Potion booster prayer icon
 - Four levels of melee strength boosting prayers
 - Four levels of projectile strength boosting prayers
@@ -49,10 +49,19 @@
 ## Discussion Outlines
 
 ### Altars
-> Altars will be multi-block structures. The altar must be constructed in a pre-defined shape (undetermined). The altars prayer points and recharge rate will be decided by what blocks are used to construct it. An activation ritual will be required. Every altar must have at least one offering table. Once activated, the blocks will not be able to be broken by normal means. A player must activate a prayer that will let them destroy the altar. If the altar is modified in any way, it will need to be reactivated. The length and danger of the ritual will scale with the altar.
+> Altars will be multi-block structures. The altar must be constructed in a pre-defined shape (undetermined). The altars prayer points and recharge rate will be decided by what blocks are used to construct it. An activation ritual will be required. During this ritual, Undead Wizard Priests may spawn, increasing in strength along with the altar. Every altar must have at least one offering table. Once activated, the blocks will not be able to be broken by normal means. A player must activate a prayer that will let them destroy the altar. If the altar is modified in any way, it will need to be reactivated. The length and danger of the ritual will scale with the altar.
 
 ### Potions
 > There are four types of potions. They will be brewed by requiring a base potion from vanilla brewing and then some additional steps at an altar. The base potion will be placed on an offering table and several ingredients must be added be also using them on the table. The potion must be exposed to direct moonlight (or something) for a while.
+
+### Undead Wizard Priests
+> These mobs may spawn when an altar is activating. There are four different levels, increasing in strength and the prayers they use. They also spawn very rarely in the world.
+
+> - at level 1 it just uses protect from magic
+- level 2 will protect range
+- level three will also protect melee and use enchance defence 3
+- anything above that will also use enhance magic 4
+- It's health also increases proportionally to it's level starting at 30 and increasing by 10 every level
 
 ### Prayer Points
 > A player's max prayer points is increased by consuming a potion that can be brewed or found in dungeons.
