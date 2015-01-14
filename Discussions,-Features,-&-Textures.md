@@ -21,12 +21,12 @@
 - Dynamic altars that change based on what they're made of.
 - Altar generation in villages.
 - Potion brewing at altars.
+- Mobs that use prayers (Undead Wizard Priests)
 - A more aesthetically pleasing display for prayer points.
 - More prayers
 
 ### Ideas and Theory
 
-- Mobs that use prayers
 - Curses/alternate prayer books
 - New dimensions (Olympia-esque?)
 
