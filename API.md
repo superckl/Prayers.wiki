@@ -76,6 +76,8 @@ This method call is telling Prayers that there is a way to create holy water bot
 
 ### Prayer Using Mobs
 
-If you wish to implement a LivingEntity that uses prayers and want to use Prayers' built in damage calculations, simply have your LivingEntity implement [IPrayerUser](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IPrayerUser.java). If the mob is to have prayer points, you must handle that yourself.
+If you wish to implement a LivingEntity that uses prayers and want to use Prayers' built in damage calculations, simply have your LivingEntity implement [IPrayerUser](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IPrayerUser.java). An example is the [Undead Wizard Priest](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/entity/EntityUndeadWizardPriest.java).
 
     public class EntityUndeadWizardPriest extends EntityMob implements IPrayerUser, IRangedAttackMob
+
+If the mob is to have prayer points, you must handle that yourself.
