@@ -32,7 +32,7 @@ Firstly, we note that in the above example, a public constructor that takes no a
 
 Prayers will no longer look for a blank constructor, and will simply invoke the method. Now, static methods may not fit into certain integration setups, so Prayers offer another way to accomplish this task.
 
-In Prayers' utility package, there is an annotation named "InstanceField". As you may expect, this can be used to tell Prayers where to look for an instance. So I have the following class:
+In Prayers' utility package, there is an annotation named "InstanceField". As you may expect, this can be used to tell Prayers where to look for an instance. Say I have the following class:
 
     public class PrayersIntegration {
     
