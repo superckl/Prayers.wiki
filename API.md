@@ -59,7 +59,7 @@ Now that we've gotten the formalities out of the way, it's time to actually do t
 
 Take the following example straight from Prayers itself:
 
-    AltarRegistry.registerBlock(Blocks.diamond_block, new SimpleAltarBlockInfoProvider(false, true, CalculationEffectType.NONE, CalculationEffectType.FIRST_ADDITION, 0F, 400F));
+    AltarRegistry.registerBlock(Blocks.diamond_block, new SimpleAltarBlockInfoProvider(false, true, CalculationEffectType.NONE, CalculationEffectType.FIRST_ADDITION, 0F, 150F));
 
 This method call is telling Prayers two things. First, that diamond blocks should be considered a valid Altar block. Second, that diamond blocks boost the max prayer points of an altar by 400 points. This example uses the [SimpleAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/SimpleAltarBlockInfoProvider.java), which is just that. It's a very simple implementation of [IAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IAltarBlockInfoProvider.java). If you wish to implement your own info providers, you are welcome to do so. Block location and metadata is passed with every call to the info provider, allowing for very specific data to be returned.
 
