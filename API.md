@@ -47,7 +47,7 @@ In Prayers' utility package, there is an annotation named "InstanceField". As yo
     	
     }
 
-In this example, if we sent the same intermod communication as before, Prayers will see that "register" is not a static method, and instead of instantiating a new instance of PrayersIntegration, it will look for a static field called "INSTANCE" in the current class that it can use as an instance. This allows you to have complete control over your instances and still have your setup be compatible with Prayers. (Note that Prayers will complain if the field you specified in the annotation isn't valid. You may also specify fully-qualified class names in the annotation if your instance is not contained in the same class.)
+In this example, if we sent the same intermod communication as before, Prayers will see that "register" is not a static method, and instead of instantiating a new instance of PrayersIntegration, it will look for a static field called "INSTANCE" in the current class that it can use as an instance. This allows you to have complete control over your instances and still have your setup be compatible with Prayers. (**Note that Prayers will complain if the field you specified in the annotation isn't valid.** You may also specify fully-qualified class names in the annotation if your instance is not contained in the same class.)
 
 If none of the above works for you, you can of course go with the classic `Loader.isModLoaded("Prayers")` approach.
 
@@ -64,3 +64,10 @@ Take the following example straight from Prayers itself:
 This method call is telling Prayers two things. First, that diamond blocks should be considered a valid Altar block. Second, that diamond blocks boost the max prayer points of an altar by 400 points. This example uses the [SimpleAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/SimpleAltarBlockInfoProvider.java), which is just that. It's a very simple implementation of [IAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IAltarBlockInfoProvider.java). If you wish to implement your own info providers, you are welcome to do so. Block location and metadata is passed with every call to the info provider, allowing for very specific data to be returned.
 
 ### Offering Table Recipes
+
+Here is another example from Prayers:
+
+    final ItemStack filledBottle = ModFluids.filledHolyBottle();
+    AltarRegistry.registerOfferingTableRecipe(new BasicTableCraftingHandler(filledBottle, new ItemStack(Items.potionitem, 1, 0), Collections.EMPTY_LIST, 200, 0.5F));
+
+This method call is telling Prayers that there is a way to create holy water bottles on offering tables. Specifically, it says that one water bottle, no tertiary ingredients, and 200 ticks with a drain of 0.5 points/tick will create one holy water bottle. **Note that the offering table only holds stacks with one item as inputs. If you wish to require more than one of an item, add it more than once to the tertiary ingredients list. The end result of the recipe may be larger than one item.** This example uses the [BasicTableCraftingHandler](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/BasicTableCraftingHandler.java), a very simple implementation of [OfferingTableCraftingHandler](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/OfferingTableCraftingHandler.java). You can feel free to implements your own crafting handlers to have special conditions.
