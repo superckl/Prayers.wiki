@@ -2,7 +2,7 @@
 
 Prayers contains a very simple API that allows you to modify nearly everything. To begin, Prayers listens to FML intermod communications with the key "register". This means that FML and will handle checking if Prayers is enabled for you! If it is, Prayers will respond to the communication you sent. Here is an example of sending a communication to Prayers:
 
-`FMLInterModComms.sendMessage("Prayers", "register", +"me.superckl.exampleaddon.integration.PrayersIntegration.register");`
+    FMLInterModComms.sendMessage("Prayers", "register", "me.superckl.exampleaddon.integration.PrayersIntegration.register");
 
 If Prayers is not enabled, this message will simply do nothing. However, if Prayers is running, it will receive the message after FML Initialization via the IMCEvent. When this happens, Prayers will parse the String you passed along with the message. In this example, the String points to the method "register" in the class "PrayersIntegration".
 
