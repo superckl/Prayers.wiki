@@ -74,7 +74,7 @@ Here is another example from Prayers:
 
 This method call is telling Prayers that there is a way to create holy water bottles on offering tables. Specifically, it says that one water bottle, no tertiary ingredients, and 200 ticks with a drain of 0.5 points/tick will create one holy water bottle. **Note that the offering table only holds stacks with one item as inputs. If you wish to require more than one of an item, add it more than once to the tertiary ingredients list. The end result of the recipe may be larger than one item.** This example uses the [BasicTableCraftingHandler](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/BasicTableCraftingHandler.java), a very simple implementation of [OfferingTableCraftingHandler](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/OfferingTableCraftingHandler.java). Feel free to implement your own crafting handlers if you need special conditions.
 
-### Prayer Using Mobs
+### Mobs That Use Prayers
 
 If you wish to implement a LivingEntity that uses prayers and want to use Prayers' built in damage calculations, simply have your LivingEntity implement [IPrayerUser](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IPrayerUser.java). An example is the [Undead Wizard Priest](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/entity/EntityUndeadWizardPriest.java):
 
