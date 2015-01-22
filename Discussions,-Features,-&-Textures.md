@@ -16,7 +16,7 @@
 - Four levels of projectile strength boosting prayers
 - Protect items prayer
 - Banner
-- Prayer boost, restore, raise, and instant restore potions (level I and II)
+- Prayer boost, restore, raise, and instant restore potions
 
 ### Planned Features
 
