@@ -1,8 +1,9 @@
 ### Needed Textures
 
+- Blessed Obsidian (animated), jeweled quartz, jeweled sandstone, polished dirt
 - Offering table model
 - General Prayer icon
-- Bone items
+- Bone items (With sparkly animated texture for exquisite)
 - Prayer tome item
 - Holy water fluid
 - Holy water bucket and bottle
