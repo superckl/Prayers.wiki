@@ -81,3 +81,10 @@ If you wish to implement a LivingEntity that uses prayers and want to use Prayer
     public class EntityUndeadWizardPriest extends EntityMob implements IPrayerUser, IRangedAttackMob
 
 If the mob is to have prayer points, you must handle that yourself.
+
+### Adding Prayers
+
+In [EnumPrayers](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/EnumPrayers.java), you'll find a method called 'addPrayer'. This is simply a helper method to add an entry to the enumeration using Forge's [EnumHelper]https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/util/EnumHelper.java(). Here is an example:
+
+    EnumPrayers.addPrayer("TEST", "test", "Test", new ArrayList<String>(), 1F, true, false, new ResourceLocation("textures/items/fire.png"))
+Of course, you should provide a nicer display name and description for the prayer.
