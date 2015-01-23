@@ -12,7 +12,7 @@ If Prayers is not enabled, this message will simply do nothing. However, if Pray
     public class PrayersIntegration {
     
     	public void register(){
-    		//Register Altar blocks and recipes here.
+    		//Register Altar blocks, prayers, and recipes here.
     	}
     
     }
