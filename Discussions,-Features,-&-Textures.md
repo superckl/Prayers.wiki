@@ -4,6 +4,7 @@
 - Offering table model
 - General Prayer icon
 - Bone items (With sparkly animated texture for exquisite)
+- NEI recipe texture for offering tables
 - Prayer tome item
 - Holy water fluid
 - Holy water bucket and bottle
