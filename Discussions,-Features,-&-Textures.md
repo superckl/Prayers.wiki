@@ -4,6 +4,7 @@
 - Offering table model
 - General Prayer icon
 - Bone items (With sparkly animated texture for exquisite)
+- Ancient tome (icon and guis)
 - NEI recipe texture for offering tables
 - Prayer tome item
 - Holy water fluid
@@ -68,3 +69,6 @@
 
 ### Prayer Points
 > A player's max prayer points is increased by consuming a potion that can be brewed or found in dungeons.
+
+### Ancient Tome
+> The ancient tome is the book for Prayers. It will contain very vague details and instructions on how to proceed through the mod, which will become more clear as you perform the actions. It is created by placing a book on an offering table.
