@@ -55,16 +55,6 @@ If none of the above works for you, you can of course go with the classic `Loade
 
 Now that we've gotten the formalities out of the way, it's time to actually do things. First, we look at registering new blocks for use in Altars.
 
-### Altar Blocks
-
-Take the following example straight from Prayers itself:
-
-    AltarRegistry.registerBlock(Blocks.diamond_block, new SimpleAltarBlockInfoProvider(false, true, CalculationEffectType.NONE, CalculationEffectType.FIRST_ADDITION, 0F, 150F));
-
-This method call is telling Prayers two things. First, that diamond blocks should be considered a valid Altar block. Second, that diamond blocks boost the max prayer points of an altar by 400 points. This example uses the [SimpleAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/SimpleAltarBlockInfoProvider.java), which is just that. It's a very simple implementation of [IAltarBlockInfoProvider](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/prayer/IAltarBlockInfoProvider.java). If you wish to implement your own info providers, you are welcome to do so. Block location and metadata is passed with every call to the info provider, allowing for very specific data to be returned.
-
-[CalculationEffectType](https://github.com/superckl/Prayers/blob/master/src/main/java/me/superckl/prayers/common/utility/CalculationEffectType.java) has four possible values: NONE, FIRST_ADDITION, MULTIPLICATION, and SECOND_ADDITION. When an Altar's stats are calculated, this determines how the number returned by the info provider is factored in. The names are self explanatory. FIRST_ADDITIONs are added first, then multiplied by all MULTIPLICATIONs, then all SECOND_ADDITIONs are added.
-
 ### Offering Table Recipes
 
 Here is another example from Prayers:
