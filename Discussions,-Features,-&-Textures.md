@@ -1,7 +1,6 @@
 ### Needed Textures
 
 - Blessed Obsidian (animated), jeweled quartz, jeweled sandstone, polished dirt
-- Offering table model
 - General Prayer icon
 - Ancient tome (icon and guis)
 - NEI recipe texture for offering tables
