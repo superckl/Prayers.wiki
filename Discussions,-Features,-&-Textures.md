@@ -3,11 +3,9 @@
 - Blessed Obsidian (animated), jeweled quartz, jeweled sandstone, polished dirt
 - Offering table model
 - General Prayer icon
-- Bone items (With sparkly animated texture for exquisite)
 - Ancient tome (icon and guis)
 - NEI recipe texture for offering tables
 - Prayer tome item
-- Holy water fluid
 - Holy water bucket and bottle
 - Protect from magic, melee, and ranged icons (16x16?)
 - Undead Wizard Priest model (Four different textures for increasing levels)
@@ -22,10 +20,8 @@
 
 ### Planned Features
 
-- Dynamic altars that change based on what they're made of.
-- Altar generation in villages.
+- Several tiers of altars with defined shapes
 - Potion brewing at altars.
-- Mobs that use prayers (Undead Wizard Priests)
 - A more aesthetically pleasing display for prayer points.
 - More prayers
 
@@ -40,9 +36,11 @@
 - Various Prayer potions, namely one that increases your max points found in loot chests. Will also be able to be brewed at altars.
 - Player prayer points system is implemented.
 - Lots of prayers. Many are inspired by Runescape.
-- Altars can be used to recharge points. Activation ritual is complete and working, but not for the multiblock.
+- Altars can be used to recharge points. Activation ritual is complete and working for tier 1.
+- Altar generation in villages.
 - The system for crafting at offering tables is implemented. Holy water is currently using it.
 - Offering tables can hold items
+- Mobs that use prayers (Undead Wizard Priests)
 - Bone drops
 - Holy water fluid and bottles
 - Overhead prayers correctly render above a player's head.
@@ -68,7 +66,7 @@
 - It's health also increases proportionally to it's level starting at 30 and increasing by 10 every level
 
 ### Prayer Points
-> A player's max prayer points is increased by consuming a potion that can be brewed or found in dungeons.
+> A player's max prayer points is increased by consuming a potion that can be brewed at tier 3+ altars or found in dungeons.
 
 ### Ancient Tome
 > The ancient tome is the book for Prayers. It will contain very vague details and instructions on how to proceed through the mod, which will become more clear as you perform the actions. It is created by placing a book on an offering table.
