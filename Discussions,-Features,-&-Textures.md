@@ -3,6 +3,7 @@
 - Blessed Obsidian (animated), jeweled quartz, jeweled sandstone, polished dirt
 - General Prayer icon
 - Ancient tome (icon and guis)
+- Exquisite bone meal
 - NEI recipe texture for offering tables
 - Prayer tome item
 - Holy water bucket and bottle
