@@ -46,6 +46,7 @@
 - Players can activate their prayers through a GUI. It can be opened by pressing "P".
 - Several commands to make points and altar management easier for server admins.
 - Waila integration
+- Thaumcraft aspects on items and entities
 
 ## Discussion Outlines
 
