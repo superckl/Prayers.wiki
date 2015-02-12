@@ -9,7 +9,7 @@
 - Holy water bucket and bottle
 - Protect from magic, melee, and ranged icons (16x16?)
 - Undead Wizard Priest model (Four different textures for increasing levels)
-- Wizard spell/shot texture (similar to fireball in rendering?)
+- Wizard spell/shot texture like wisp from Thaumcraft (similar to fireball in rendering?)
 - Background for overhead prayers
 - Potion booster prayer icon
 - Four levels of melee strength boosting prayers
