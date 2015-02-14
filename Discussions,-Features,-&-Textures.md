@@ -1,15 +1,25 @@
 ### Witch AI
 
 It'll always try to keep its distance from the player
+
 Once it gets x blocks away, it'll fire rapidly
+
 If it doesn't get interrupted, it'll change positions when it's done
+
 Keeping distance from the player and fire again
+
 If the player interrupts it, it will either fly x blocks away, or poison/slow the player
+
 If the player is poisoned/slowed, it will remain stationary for 3 seconds after the poison, then fly x blocks away
+
 The 3 second window gives the player enough to get a couple swings off with the debuffs
+
 To make level 3 and 4 more difficult, we'll have the wizard summon mobs via a portal, and fire more rapid, tracking orbs
+
 They could have a shield that must be taken down prior to damaging it
+
 And the shield regens after not being damaged for 7 seconds
+
 And it if's possible, the poison cloud could heal any mobs in it
 
 ### Needed Textures
